@@ -27,7 +27,7 @@ jobs:
         run: |
           docker build -t vacation-planner .
           docker tag vacation-planner:latest \
-            964117916805.dkr.ecr.ap-southeast-2.amazonaws.com/vacation-planner01/vacation-planner:latest
+            964117916805.dkr.ecr.ap-southeast-2.amazonaws.com/vacation-planner01:latest
 
           docker push \
-            964117916805.dkr.ecr.ap-southeast-2.amazonaws.com/vacation-planner01/vacation-planner:latest
+            964117916805.dkr.ecr.ap-southeast-2.amazonaws.com/vacation-planner01:latest
