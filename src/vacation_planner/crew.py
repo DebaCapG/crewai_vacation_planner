@@ -24,7 +24,7 @@ class ExaSearchTool(BaseTool):
 # ---------- #1 Agentcore imports  --------------------
 
 app = BedrockAgentCoreApp()
-llm=LLM(model="bedrock/us.amazon.nova-lite-v1:0")
+llm=LLM(model="bedrock/apac.amazon.nova-lite-v1:0")
 
 
 @CrewBase
