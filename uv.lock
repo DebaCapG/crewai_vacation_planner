@@ -731,6 +731,24 @@ wheels = [
 ]
 
 [[package]]
+name = "exa-py"
+version = "2.30.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "httpcore" },
+    { name = "httpx" },
+    { name = "openai" },
+    { name = "pydantic" },
+    { name = "python-dotenv" },
+    { name = "requests" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a3/d2/6e56f4c14078f1c29c3b4a5dc7aa8f79d87a458c7b1adebeaaf45f2d6119/exa_py-2.30.0.tar.gz", hash = "sha256:ccb46cde2acd5b8678d30548672fff4b1740a98f9ef9d55abde443a99f244164", size = 127045, upload-time = "2026-12-02T11:09:13.337Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2d/d0/2209faa37c2f3e992cc69ac12cb32feb6d169e8cedc0b75d586c35e03e68/exa_py-2.30.0-py3-none-any.whl", hash = "sha256:0148bee6e97d8427f09a09aedd1731650d25f8635cec5b4cdc8050f9624792c8", size = 153330, upload-time = "2026-12-02T11:09:12.073Z" },
+]
+
+[[package]]
 name = "exceptiongroup"
 version = "1.3.2"
 source = { registry = "https://pypi.org/simple" }
@@ -3827,10 +3845,14 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "crewai", extra = ["bedrock", "tools"] },
+    { name = "exa-py" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "crewai", extras = ["tools", "bedrock"], specifier = ">=1.15.47,<2.0.0" }]
+requires-dist = [
+    { name = "crewai", extras = ["tools", "bedrock"], specifier = ">=1.15.47,<2.0.0" },
+    { name = "exa-py", specifier = ">=2.30.0" },
+]
 
 [[package]]
 name = "wrapt"

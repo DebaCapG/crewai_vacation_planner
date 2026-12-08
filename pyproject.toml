@@ -5,7 +5,8 @@ description = "vacation_planner using crewAI"
 authors = [{ name = "Your Name", email = "you@example.com" }]
 requires-python = ">=3.10,<3.14"
 dependencies = [
-    "crewai[tools,bedrock]>=1.15.47,<2.0.0"
+    "crewai[tools,bedrock]>=1.15.47,<2.0.0",
+    "exa-py>=2.30.0",
 ]
 
 [project.scripts]
